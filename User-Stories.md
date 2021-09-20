@@ -63,5 +63,5 @@ As a Project Manager, I can use a Demo Account so that I can use the application
 ## Auth Styling Complete 🦋
 ### User Story
 As a User, I would like to see at least basic styling on the signup and login forms so that the application doesn’t appear too similarly to the default application provided.
-## Acceptance Criteria
+### Acceptance Criteria
 - Sign up and Login forms have been styled appropriately. 
