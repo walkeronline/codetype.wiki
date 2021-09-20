@@ -1,4 +1,4 @@
-# ? Wiki
+# Home 🏡
 
 ## [Feature List ✔️](https://github.com/walkerwilliamsx/my-capstone/wiki/Feature-List)
 
