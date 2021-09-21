@@ -1,3 +1,3 @@
 # Database Schema 🖥️
 
-![Database Schema](https://i.ibb.co/8XSxh73/brave-qi-S3-BAy1do.png)
+![Database Schema](https://i.ibb.co/9TLX41f/brave-D41yqf0-Wnz.png)
