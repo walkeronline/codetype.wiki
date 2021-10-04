@@ -1,1 +1,11 @@
 # Feature List ✔️
+- Coding Speed Test
+  - Create Tests for other users to use
+  - View other users tests
+  - Take tests to get an estimated coding WPM
+  - Edit your own tests
+  - Delete your own tests
+- Friends
+  - Add friends to easily access their profile / tests
+  - View friends in pop-up menu
+  - Delete friends
